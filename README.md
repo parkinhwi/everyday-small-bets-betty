@@ -12,7 +12,7 @@
 
 ## 파일
 
-- `index.html`, `style.css`: 페이지
+- `index.html`, `style.css`, `video.js`: 페이지
 - `images/original`: 비핸스에 올린 이미지 원본 (파일 번호는 페이지 안의 순서)
 - `images/2800`, `images/1400`: 화면 크기에 맞춰 불러오는 이미지
 - 영상 15개는 비핸스와 똑같이 Vimeo에서 재생됩니다. 영상 파일은 이 저장소에 없습니다.
